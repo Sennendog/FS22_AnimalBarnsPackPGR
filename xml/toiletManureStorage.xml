@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<placeable type="silo" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="../../../../../shared/xml/schema/placeable.xsd">
+    <storeData>
+        <name>
+			<en>Toilet With A Slurry Tank</en>
+			<de>Toilette Mit Gülletank</de>
+			<pl>Kibel Z Szambem</pl>
+		</name>
+        <image>store/store_toiletManureStorage.png</image>
+        <functions>
+            <function>$l10n_function_liquidManureTank</function>
+        </functions>
+        <price>12000</price>
+        <dailyUpkeep>10</dailyUpkeep>
+        <lifetime>1000</lifetime>
+        <rotation>0</rotation>
+        <brand>NONE</brand>
+        <species>placeable</species>
+        <category>silos</category>
+        <brush>
+            <type>placeable</type>
+            <category>buildings</category>
+            <tab>silos</tab>
+        </brush>
+        <vertexBufferMemoryUsage>839680</vertexBufferMemoryUsage>
+        <indexBufferMemoryUsage>154624</indexBufferMemoryUsage>
+        <textureMemoryUsage>11665408</textureMemoryUsage>
+        <audioMemoryUsage>0</audioMemoryUsage>
+        <instanceVertexBufferMemoryUsage>0</instanceVertexBufferMemoryUsage>
+        <instanceIndexBufferMemoryUsage>0</instanceIndexBufferMemoryUsage>
+    </storeData>
+
+	<base>
+        <filename>i3d/toiletManureStorage/toiletManureStorage.i3d</filename>
+        <canBeRenamed>true</canBeRenamed>
+        <boughtWithFarmland>true</boughtWithFarmland>
+    </base>
+	
+	<placement useRandomYRotation="false" useManualYRotation="true" >
+        <testAreas>
+            <testArea startNode="0>5|0" endNode="0>5|0|0"/>
+        </testAreas>
+		
+<sounds>
+<place template="smallImp" />
+</sounds> 
+    </placement>
+	
+    <clearAreas>
+        <clearArea startNode="0>4|0" widthNode="0>4|0|0" heightNode="0>4|0|1"/>
+    </clearAreas>
+
+    <leveling requireLeveling="true" maxSmoothDistance="10" maxSlope="75" maxEdgeAngle="30">
+        <levelAreas>
+            <levelArea startNode="0>4|0" widthNode="0>4|0|0" heightNode="0>4|0|1" groundType="dirt"/>
+        </levelAreas>
+    </leveling>
+
+
+    <tipOcclusionUpdateAreas>
+        <tipOcclusionUpdateArea startNode="0>8|0" endNode="0>8|0|0" />
+    </tipOcclusionUpdateAreas>
+
+    <ai>
+        <updateAreas>
+            <updateArea startNode="0>8|0" endNode="0>8|0|0" />
+        </updateAreas>
+        <splines>
+            <spline node="0>7|2" />
+        </splines>
+    </ai>
+	
+	<silo>
+        <loadingStation node="0>2|0" supportsExtension="true" storageRadius="70">
+            <loadTrigger triggerNode="0>7|0|0" fillLitersPerSecond="2000" dischargeNode="0>7|0|1" fillTypes="LIQUIDMANURE DIGESTATE" aiNode="0>7|1"/>
+        </loadingStation>
+
+        <unloadingStation supportsExtension="true" storageRadius="50" >
+            <unloadTrigger exactFillRootNode="0>6|0" fillTypes="LIQUIDMANURE DIGESTATE" aiNode="0>7|1"/>
+        </unloadingStation>
+
+        <storages>
+            <storage node="0" fillTypes="LIQUIDMANURE DIGESTATE" capacity="450000" isExtension="true">
+            </storage>
+        </storages>
+    </silo>
+	<indoorAreas/>
+
+	<infoTrigger triggerNode="0>12"/>
+
+    <hotspots>
+        <hotspot type="LOADING" linkNode="0>11" teleportNode="0>11" />
+    </hotspots>
+
+    <manureSystem hasConnectors="true"/>
+
+    <manureSystemConnectors>
+        <connector type="COUPLING" componentNode="0>13|0" node="0>13|0|4" lockAnimationIndex="1" manureFlowAnimationIndex="2" fillTypes="LIQUIDMANURE"/>			
+    </manureSystemConnectors>
+
+    <animatedObjects>
+        <animatedObject>
+            <animation duration="0.25">
+                <part node="0>13|0|0">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1" rotation="0 0 -125"/>
+                </part>
+                <part node="0>13|0|1">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1" rotation="0 0 -15"/>
+                </part>			
+                <part node="0>13|0|1|0">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1" rotation="0 0 5.45"/>
+                </part>
+            </animation>
+        </animatedObject>
+        <animatedObject>
+            <animation duration="0.25">
+                <part node="0>13|0|2">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1" rotation="0 0 90"/>
+                </part>
+                <part node="0>13|0|2|0">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1" rotation="0 0 -124"/>
+                </part>
+                <part node="0>13|0|3">
+                    <keyFrame time="0.0" translation="-0.074 -0.059 0.003"/>
+                    <keyFrame time="1" translation="-0.074 0.071 0.003"/>
+                </part>
+            </animation>
+        </animatedObject>
+	
+		<!--drzwi-->
+        <animatedObject saveId="doors" >
+            <animation duration="3">
+                <part node="0>1|0">
+                    <keyFrame time="0.0" rotation="0 0 0"/>
+                    <keyFrame time="1.0" rotation="0 100 0"/>
+                </part>
+            </animation>
+            <controls triggerNode="0>1|1" posAction="ACTIVATE_HANDTOOL" posText="action_openDoor" negText="action_closeDoor" />
+            <sounds>
+                <moving linkNode="0>1|0" template="fenceLoop" />
+                <posEnd linkNode="0>1|0" template="fenceOpen" />
+                <negEnd linkNode="0>1|0" template="fenceClose" />
+            </sounds>
+        </animatedObject>
+	</animatedObjects>
+	
+    <triggerMarkers>
+        <triggerMarker node="0>9"   filename="$data/shared/assets/marker/markerIcons.xml" id="LOAD" />
+        <triggerMarker node="0>10" filename="$data/shared/assets/marker/markerIcons.xml" id="UNLOAD" />
+    </triggerMarkers>
+
+</placeable>

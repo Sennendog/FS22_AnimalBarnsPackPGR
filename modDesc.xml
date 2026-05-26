@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" standalone="no" ?>
+<modDesc descVersion="80">
+    <author>LeoLeo</author>
+    <version>1.0.0.1</version>
+    <title>
+        <en>PGR Animal Barns Pack (HENNE PATCHED)</en>
+        <de>PGR Tierställe Paket</de>
+        <pl>Paczka Zagród PGR</pl>
+    </title>
+    <description>
+<en>
+<![CDATA[A pack of buildings recrated from a State Agricultural Farm (PGR) located in Łaźniki, Poland.
+
+The pack of PGR animal barns includes:
+Large barn:
+- Capacity: 100 cows
+- Price: 150000 $
+- Daily cost: 40 $
+
+Large piggery:
+- Capacity: 100 pigs
+- Price: 120000 $
+- Daily cost: 40 $
+
+Large sheepfold:
+- Capacity: 100 sheep
+- Price: 120000 $
+- Daily cost: 40 $
+
+Small barn:
+- Capacity: 20 cows
+- Price: 80000 $
+- Daily cost: 20 $
+
+Small piggery:
+- Capacity: 20 pigs
+- Price: 70000 $
+- Daily cost: 20 $
+
+Small sheepfold:
+- Capacity: 20 sheep
+- Price: 70000 $
+- Daily cost: 20 $
+
+Toilet (liquid manure silo):
+- Price: 12000 $
+- Daily cost: 10 $
+
+All buildings in the pack are adapted for the Manure System modification.
+
+INFO: Enhanced Animal System mod is recommended for the correct display animals in small pens but is's not required.
+]]>
+</en>
+<de>
+<![CDATA[Ein Gebäudepaket, das aus einem staatlichen landwirtschaftlichen Betrieb (PGR) in Łaźniki, Polen, stammt.
+
+Das PGR-Paket umfasst:
+Einen großen Kuhstall:
+- Kapazität: 100 Kühe
+- Preis: 150000 €
+- Unterhalt: 40 €
+
+Großer Schweinestall:
+- Kapazität: 100 Schweine
+- Preis: 120000 €
+- Unterhalt: 40 €
+
+Großer Schafstall:
+- Kapazität: 100 Schafe
+- Preis: 120000 €
+- Unterhalt: 40 €
+
+Kleiner Stall:
+- Kapazität: 20 Kühe
+- Preis: 80000 €
+- Unterhalt: 20 €
+
+Kleiner Schweinestall:
+- Kapazität: 20 Schweine
+- Preis: 70000 €
+- Unterhalt: 20 €
+
+Kleiner Schafstall:
+- Kapazität: 20 Schafe
+- Preis: 70000 €
+- Unterhalt: 20 €
+
+Toilette (Güllesilo):
+- Preis: 12000 €
+- Unterhalt: 10 €
+
+Alle Gebäude in diesem Paket sind mit der Modifikation Manure System angepasst.
+
+INFO: Die Modifikation Enhanced Animal System wird für den korrekten Betrieb von kleinen Ställen empfohlen.
+]]>
+</de>
+<pl>
+<![CDATA[Paczka budynków odwzorowanych z Państwowego Gospodarstwa Rolnego (PGR) znajdującego się w Polsce w miejscowości Łaźniki.
+Paczka zagród PGR zawiera:
+Duża obora:
+- Pojemność: 100 krów
+- Cena: 150 000 €
+- Dzienny koszt: 40 €
+
+Duża chlewnia:
+- Pojemność: 100 świń
+- Cena: 120 000 €
+- Dzienny koszt: 40 €
+
+Duża owczarnia:
+- Pojemność: 100 owiec
+- Cena: 120 000 €
+- Dzienny koszt: 40 €
+
+Mała obora:
+- Pojemność: 20 krów
+- Cena: 80 000 €
+- Dzienny koszt: 20 €
+
+Mała chlewnia:
+- Pojemność: 20 świń
+- Cena: 70 000 €
+- Dzienny koszt: 20 €
+
+Mała owczarnia:
+- Pojemność: 20 owiec
+- Cena: 70 000 €
+- Dzienny koszt: 20 €
+
+Toaleta (silos na płynną gnojowice):
+- Cena: 12 000 €
+- Dzienny koszt: 10 €
+
+Wszystkie budynki w paczce są przystosowana pod modyfikację Manure System.
+
+INFO: Dla poprawnego działania małych zagród zalecany jest mod Enhanced Animal System.
+]]>
+
+</pl>
+    </description>
+    <iconFilename>icon_AnimalBarnsPackPGR.dds</iconFilename>
+    <multiplayer supported="true" />
+
+    <storeItems>
+        <storeItem xmlFilename="xml/bigCowshedPasture.xml" />
+		<storeItem xmlFilename="xml/bigPigstyPasture.xml" />
+		<storeItem xmlFilename="xml/bigSheepBarnPasture.xml" />
+		<storeItem xmlFilename="xml/smallCowshedFence.xml" />
+		<storeItem xmlFilename="xml/smallPigstyFence.xml" />
+		<storeItem xmlFilename="xml/smallSheepBarnFence.xml" />
+		<storeItem xmlFilename="xml/toiletManureStorage.xml" />
+    </storeItems>
+</modDesc>

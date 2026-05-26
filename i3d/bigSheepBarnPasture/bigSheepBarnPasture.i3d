@@ -1,0 +1,890 @@
+<?xml version="1.0" encoding="iso-8859-1"?>
+
+<i3D name="bigSheepBarnPasture.i3d" version="1.6" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://i3d.giants.ch/schema/i3d-1.6.xsd">
+  <Asset>
+    <Export program="GIANTS Editor 64bit" version="9.0.6"/>
+  </Asset>
+
+  <Files>
+    <File fileId="55" filename="$data/maps/mapAlpine/textures/props/alpsFence05_diffuse.dds"/>
+    <File fileId="56" filename="$data/maps/mapAlpine/textures/props/alpsFence05_normal.dds"/>
+    <File fileId="57" filename="$data/maps/mapAlpine/textures/props/alpsFence05_specular.dds"/>
+    <File fileId="70" filename="$data/maps/mapAlpine/textures/props/barrelsSET_diffuse.png"/>
+    <File fileId="71" filename="$data/maps/mapAlpine/textures/props/barrelsSET_normal.png"/>
+    <File fileId="72" filename="$data/maps/mapAlpine/textures/props/barrelsSET_specular.png"/>
+    <File fileId="61" filename="$data/maps/mapFR/textures/props/manholeFR_diffuse.png"/>
+    <File fileId="62" filename="$data/maps/mapFR/textures/props/manholeFR_normal.png"/>
+    <File fileId="63" filename="$data/maps/mapFR/textures/props/manholeFR_specular.png"/>
+    <File fileId="103" filename="$data/maps/mapUS/textures/props/horseProps_diffuse.png"/>
+    <File fileId="104" filename="$data/maps/mapUS/textures/props/horseProps_normal.png"/>
+    <File fileId="105" filename="$data/maps/mapUS/textures/props/horseProps_specular.png"/>
+    <File fileId="88" filename="$data/maps/mapUS/textures/props/stormLampsGlass_diffuse.png"/>
+    <File fileId="89" filename="$data/maps/mapUS/textures/props/stormLampsGlass_normal.png"/>
+    <File fileId="90" filename="$data/maps/mapUS/textures/props/stormLampsGlass_specular.png"/>
+    <File fileId="85" filename="$data/maps/mapUS/textures/props/stormLamps_diffuse.png"/>
+    <File fileId="86" filename="$data/maps/mapUS/textures/props/stormLamps_normal.png"/>
+    <File fileId="87" filename="$data/maps/mapUS/textures/props/stormLamps_specular.png"/>
+    <File fileId="109" filename="$data/maps/mapUS/textures/props/waterContainer_diffuse.png"/>
+    <File fileId="110" filename="$data/maps/mapUS/textures/props/waterContainer_normal.png"/>
+    <File fileId="111" filename="$data/maps/mapUS/textures/props/waterContainer_specular.png"/>
+    <File fileId="53" filename="$data/maps/textures/shared/default_normal.dds"/>
+    <File fileId="26" filename="$data/maps/textures/shared/default_specular.dds"/>
+    <File fileId="16" filename="$data/maps/textures/shared/mapDirtAlpine_diffuse.dds"/>
+    <File fileId="9" filename="$data/maps/textures/shared/mapDirt_diffuse.dds"/>
+    <File fileId="115" filename="$data/maps/textures/shared/props/boardStack02_diffuse.png"/>
+    <File fileId="116" filename="$data/maps/textures/shared/props/boardStack02_normal.png"/>
+    <File fileId="117" filename="$data/maps/textures/shared/props/boardStack02_specular.png"/>
+    <File fileId="82" filename="$data/maps/textures/shared/props/bucketWood02_diffuse.png"/>
+    <File fileId="83" filename="$data/maps/textures/shared/props/bucketWood02_normal.png"/>
+    <File fileId="84" filename="$data/maps/textures/shared/props/bucketWood02_specular.png"/>
+    <File fileId="76" filename="$data/maps/textures/shared/props/buildingBricksAndBags_diffuse.png"/>
+    <File fileId="77" filename="$data/maps/textures/shared/props/buildingBricksAndBags_normal.png"/>
+    <File fileId="78" filename="$data/maps/textures/shared/props/buildingBricksAndBags_specular.png"/>
+    <File fileId="112" filename="$data/maps/textures/shared/props/cardboardBoxes_diffuse.png"/>
+    <File fileId="113" filename="$data/maps/textures/shared/props/cardboardBoxes_normal.png"/>
+    <File fileId="114" filename="$data/maps/textures/shared/props/cardboardBoxes_specular.png"/>
+    <File fileId="79" filename="$data/maps/textures/shared/props/gardenSink04_diffuse.png"/>
+    <File fileId="80" filename="$data/maps/textures/shared/props/gardenSink04_normal.png"/>
+    <File fileId="81" filename="$data/maps/textures/shared/props/gardenSink04_specular.png"/>
+    <File fileId="100" filename="$data/maps/textures/shared/props/hammers_diffuse.png"/>
+    <File fileId="101" filename="$data/maps/textures/shared/props/hammers_normal.png"/>
+    <File fileId="102" filename="$data/maps/textures/shared/props/hammers_specular.png"/>
+    <File fileId="94" filename="$data/maps/textures/shared/props/interiorPropsUS_diffuse.png"/>
+    <File fileId="95" filename="$data/maps/textures/shared/props/interiorPropsUS_normal.png"/>
+    <File fileId="96" filename="$data/maps/textures/shared/props/interiorPropsUS_specular.png"/>
+    <File fileId="65" filename="$data/maps/textures/shared/props/metalTrashSet_diffuse.png"/>
+    <File fileId="66" filename="$data/maps/textures/shared/props/metalTrashSet_normal.png"/>
+    <File fileId="67" filename="$data/maps/textures/shared/props/metalTrashSet_specular.png"/>
+    <File fileId="97" filename="$data/maps/textures/shared/props/oiler_diffuse.png"/>
+    <File fileId="98" filename="$data/maps/textures/shared/props/oiler_normal.png"/>
+    <File fileId="99" filename="$data/maps/textures/shared/props/oiler_specular.png"/>
+    <File fileId="91" filename="$data/maps/textures/shared/props/paintBucket_diffuse.png"/>
+    <File fileId="92" filename="$data/maps/textures/shared/props/paintBucket_normal.png"/>
+    <File fileId="93" filename="$data/maps/textures/shared/props/paintBucket_specular.png"/>
+    <File fileId="68" filename="$data/maps/textures/shared/props/propsDecals_diffuse.png"/>
+    <File fileId="69" filename="$data/maps/textures/shared/props/propsDecals_specular.png"/>
+    <File fileId="106" filename="$data/maps/textures/shared/props/shovelGreen_diffuse.png"/>
+    <File fileId="107" filename="$data/maps/textures/shared/props/shovelGreen_normal.png"/>
+    <File fileId="108" filename="$data/maps/textures/shared/props/shovelGreen_specular.png"/>
+    <File fileId="58" filename="$data/maps/textures/shared/props/storeInteriorProps_diffuse.png"/>
+    <File fileId="59" filename="$data/maps/textures/shared/props/storeInteriorProps_normal.png"/>
+    <File fileId="60" filename="$data/maps/textures/shared/props/storeInteriorProps_specular.png"/>
+    <File fileId="73" filename="$data/maps/textures/shared/props/wateringCanCopper_diffuse.png"/>
+    <File fileId="74" filename="$data/maps/textures/shared/props/wateringCanCopper_normal.png"/>
+    <File fileId="75" filename="$data/maps/textures/shared/props/wateringCanCopper_specular.png"/>
+    <File fileId="37" filename="$data/maps/textures/shared/warningStripes_diffuse.png"/>
+    <File fileId="38" filename="$data/maps/textures/shared/warningStripes_normal.png"/>
+    <File fileId="39" filename="$data/maps/textures/shared/warningStripes_specular.png"/>
+    <File fileId="54" filename="$data/maps/textures/shared/window_specular.dds"/>
+    <File fileId="18" filename="$data/placeables/rudolfHormann/strawBed_diffuse.dds"/>
+    <File fileId="19" filename="$data/placeables/rudolfHormann/strawBed_normal.dds"/>
+    <File fileId="20" filename="$data/placeables/rudolfHormann/strawBed_specular.dds"/>
+    <File fileId="7" filename="$data/shaders/buildingShader.xml"/>
+    <File fileId="48" filename="$data/shaders/decalShader.xml"/>
+    <File fileId="36" filename="$data/shaders/glowShader.xml"/>
+    <File fileId="64" filename="$data/shaders/placeableShader.xml"/>
+    <File fileId="120" filename="$data/shaders/vehicleShader.xml"/>
+    <File fileId="21" filename="$data/shaders/vertexPaintShader.xml"/>
+    <File fileId="45" filename="$data/shared/assets/wire_diffuse.dds"/>
+    <File fileId="46" filename="$data/shared/assets/wire_normal.dds"/>
+    <File fileId="47" filename="$data/shared/assets/wire_vmask.dds"/>
+    <File fileId="23" filename="$data/shared/default_normal.png"/>
+    <File fileId="34" filename="$data/shared/window02_diffuse.dds"/>
+    <File fileId="52" filename="$data/shared/window_diffuse.dds"/>
+    <File fileId="4" filename="../../textures/atlas01_diffuse.dds"/>
+    <File fileId="12" filename="../../textures/atlas01_height.dds"/>
+    <File fileId="5" filename="../../textures/atlas01_normal.dds"/>
+    <File fileId="6" filename="../../textures/atlas01_specular.dds"/>
+    <File fileId="27" filename="../../textures/atlas02_diffuse.dds"/>
+    <File fileId="31" filename="../../textures/atlas02_height.dds"/>
+    <File fileId="28" filename="../../textures/atlas02_normal.dds"/>
+    <File fileId="29" filename="../../textures/atlas02_specular.dds"/>
+    <File fileId="13" filename="../../textures/atlas03_diffuse.dds"/>
+    <File fileId="17" filename="../../textures/atlas03_height.dds"/>
+    <File fileId="14" filename="../../textures/atlas03_normal.dds"/>
+    <File fileId="15" filename="../../textures/atlas03_specular.dds"/>
+    <File fileId="35" filename="../../textures/bake_normal.dds"/>
+    <File fileId="40" filename="../../textures/dachowkaNowa_diffuse.dds"/>
+    <File fileId="44" filename="../../textures/dachowka_diffuse.dds"/>
+    <File fileId="43" filename="../../textures/dachowka_height.dds"/>
+    <File fileId="41" filename="../../textures/dachowka_normal.dds"/>
+    <File fileId="42" filename="../../textures/dachowka_specular.dds"/>
+    <File fileId="49" filename="../../textures/hay_diffuse.dds"/>
+    <File fileId="50" filename="../../textures/hay_normal.dds"/>
+    <File fileId="51" filename="../../textures/hay_specular.dds"/>
+    <File fileId="32" filename="../../textures/lampa_diffuse.dds"/>
+    <File fileId="33" filename="../../textures/lampa_normal.dds"/>
+    <File fileId="118" filename="../../textures/manureDocking_normal.dds"/>
+    <File fileId="119" filename="../../textures/manureDocking_specular.dds"/>
+    <File fileId="8" filename="../../textures/oboraPGR_specMask.dds"/>
+    <File fileId="30" filename="../../textures/toilet_specMask.dds"/>
+  </Files>
+
+
+  <Materials>
+    <Material name="altas02" materialId="5" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="27"/>
+      <Normalmap fileId="28" bumpDepth="0.1"/>
+      <Glossmap fileId="29"/>
+      <Custommap name="mMaskMap" fileId="26"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+      <Custommap name="mParallaxMap" fileId="31"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="altas02" materialId="6" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="27"/>
+      <Normalmap fileId="28"/>
+      <Glossmap fileId="29"/>
+      <Custommap name="mMaskMap" fileId="30"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+      <Custommap name="mParallaxMap" fileId="31"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="0 0 0 0"/>
+    </Material>
+    <Material name="altas02SPEC" materialId="7" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="27"/>
+      <Normalmap fileId="28" bumpDepth="0.3"/>
+      <Glossmap fileId="29"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+      <Custommap name="mParallaxMap" fileId="31"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="atlas01" materialId="8" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="4"/>
+      <Normalmap fileId="5" bumpDepth="0.1"/>
+      <Glossmap fileId="6"/>
+      <Custommap name="mMaskMap" fileId="26"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+      <Custommap name="mParallaxMap" fileId="12"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="atlas01SPEC" materialId="9" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="4"/>
+      <Normalmap fileId="5" bumpDepth="0.1"/>
+      <Glossmap fileId="6"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+      <Custommap name="mParallaxMap" fileId="12"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="atlas03" materialId="10" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="15"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+      <Custommap name="mParallaxMap" fileId="17"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="0 0 0 0"/>
+    </Material>
+    <Material name="atlas03" materialId="11" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="15"/>
+      <Custommap name="mMaskMap" fileId="30"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+      <Custommap name="mParallaxMap" fileId="17"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="atlas03SPEC" materialId="12" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="13"/>
+      <Normalmap fileId="14"/>
+      <Glossmap fileId="15"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+      <Custommap name="mParallaxMap" fileId="17"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="barrelsSET_mat" materialId="13">
+      <Texture fileId="70"/>
+      <Normalmap fileId="71"/>
+      <Glossmap fileId="72"/>
+    </Material>
+    <Material name="boardStack_mat" materialId="14">
+      <Texture fileId="115"/>
+      <Normalmap fileId="116"/>
+      <Glossmap fileId="117"/>
+    </Material>
+    <Material name="bucketWood02_mat" materialId="15">
+      <Texture fileId="82"/>
+      <Normalmap fileId="83"/>
+      <Glossmap fileId="84"/>
+    </Material>
+    <Material name="buildingBricksAndBags_mat" materialId="16">
+      <Texture fileId="76"/>
+      <Normalmap fileId="77" bumpDepth="0"/>
+      <Glossmap fileId="78"/>
+    </Material>
+    <Material name="cardboardBoxes_mat" materialId="17">
+      <Texture fileId="112"/>
+      <Normalmap fileId="113"/>
+      <Glossmap fileId="114"/>
+    </Material>
+    <Material name="couplings_mat" materialId="18" diffuseColor="0.494118 0.494118 0.494118 1" customShaderId="120" customShaderVariation="colorMask">
+      <Normalmap fileId="118"/>
+      <Glossmap fileId="119"/>
+      <CustomParameter name="RDT" value="1 0.97 0 0"/>
+    </Material>
+    <Material name="dachowkaNowaSPEC" materialId="19" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="40"/>
+      <Normalmap fileId="41" bumpDepth="0.2"/>
+      <Glossmap fileId="42"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+      <Custommap name="mParallaxMap" fileId="43"/>
+      <CustomParameter name="dirtMossMix" value="1 1 120000 0"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="dachowkaSPEC" materialId="20" customShaderId="7" customShaderVariation="customParallax">
+      <Texture fileId="44"/>
+      <Normalmap fileId="41" bumpDepth="0.2"/>
+      <Glossmap fileId="42"/>
+      <Custommap name="mMaskMap" fileId="8"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+      <Custommap name="mParallaxMap" fileId="43"/>
+      <CustomParameter name="snowScale" value="1 0 0 1"/>
+    </Material>
+    <Material name="gardenSink04_mat" materialId="21">
+      <Texture fileId="79"/>
+      <Normalmap fileId="80"/>
+      <Glossmap fileId="81"/>
+    </Material>
+    <Material name="hammers_mat" materialId="22">
+      <Texture fileId="100"/>
+      <Normalmap fileId="101"/>
+      <Glossmap fileId="102"/>
+    </Material>
+    <Material name="horseProps_mat" materialId="23" customShaderId="7">
+      <Texture fileId="103"/>
+      <Normalmap fileId="104"/>
+      <Glossmap fileId="105"/>
+      <Custommap name="mMaskMap" fileId="26"/>
+      <Custommap name="mDirtDiffuse" fileId="9"/>
+    </Material>
+    <Material name="i3d_default_material" materialId="24" diffuseColor="0.8 0.8 0.8 1" specularColor="0.6 1 0">
+    </Material>
+    <Material name="interiorPropsUS_mat" materialId="25">
+      <Texture fileId="94"/>
+      <Normalmap fileId="95"/>
+      <Glossmap fileId="96"/>
+    </Material>
+    <Material name="kratka" materialId="26" alphaBlending="true" customShaderId="48">
+      <Texture fileId="45"/>
+      <Normalmap fileId="46"/>
+      <Glossmap fileId="47"/>
+    </Material>
+    <Material name="lambert1" materialId="27" diffuseColor="0.494118 0.494118 0.494118 1">
+    </Material>
+    <Material name="lampaUliczna" materialId="28" customShaderId="7">
+      <Texture fileId="32"/>
+      <Normalmap fileId="33"/>
+      <Glossmap fileId="26"/>
+      <Custommap name="mMaskMap" fileId="30"/>
+      <Custommap name="mDirtDiffuse" fileId="16"/>
+    </Material>
+    <Material name="manholeFR_mat" materialId="29" customShaderId="64">
+      <Texture fileId="61"/>
+      <Normalmap fileId="62"/>
+      <Glossmap fileId="63"/>
+    </Material>
+    <Material name="metalTrashSet_mat" materialId="30">
+      <Texture fileId="65"/>
+      <Normalmap fileId="66"/>
+      <Glossmap fileId="67"/>
+    </Material>
+    <Material name="oiler_mat" materialId="31">
+      <Texture fileId="97"/>
+      <Normalmap fileId="98"/>
+      <Glossmap fileId="99"/>
+    </Material>
+    <Material name="paintBucket_mat" materialId="32">
+      <Texture fileId="91"/>
+      <Normalmap fileId="92"/>
+      <Glossmap fileId="93"/>
+    </Material>
+    <Material name="propsDecals_mat" materialId="33" alphaBlending="true" customShaderId="48">
+      <Texture fileId="68"/>
+      <Normalmap fileId="23"/>
+      <Glossmap fileId="69"/>
+    </Material>
+    <Material name="shovelGreen_mat" materialId="34">
+      <Texture fileId="106"/>
+      <Normalmap fileId="107"/>
+      <Glossmap fileId="108"/>
+    </Material>
+    <Material name="sianko" materialId="35" alphaBlending="true" customShaderId="48">
+      <Texture fileId="49"/>
+      <Normalmap fileId="50"/>
+      <Glossmap fileId="51"/>
+    </Material>
+    <Material name="siatka" materialId="36" alphaBlending="true" customShaderId="48">
+      <Texture fileId="55"/>
+      <Normalmap fileId="56"/>
+      <Glossmap fileId="57"/>
+    </Material>
+    <Material name="storeInteriorProps_mat" materialId="37">
+      <Texture fileId="58"/>
+      <Normalmap fileId="59" bumpDepth="0"/>
+      <Glossmap fileId="60"/>
+    </Material>
+    <Material name="stormLamps_mat" materialId="38">
+      <Texture fileId="85"/>
+      <Normalmap fileId="86" bumpDepth="0.3"/>
+      <Glossmap fileId="87"/>
+    </Material>
+    <Material name="stormLampsGlass_mat" materialId="39" alphaBlending="true">
+      <Texture fileId="88"/>
+      <Normalmap fileId="89"/>
+      <Glossmap fileId="90"/>
+    </Material>
+    <Material name="straw" materialId="40" customShaderId="21" customShaderVariation="alphaNoise">
+      <Texture fileId="18"/>
+      <Normalmap fileId="19"/>
+      <Glossmap fileId="20"/>
+      <CustomParameter name="uvScale" value="2 2 2 0.5"/>
+      <CustomParameter name="alphaShift" value="0.75 0 0 0"/>
+      <CustomParameter name="snowScale" value="0 0 0 0"/>
+    </Material>
+    <Material name="szklo" materialId="41" alphaBlending="true">
+      <Texture fileId="34"/>
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="26"/>
+    </Material>
+    <Material name="szkloEmmisive" materialId="42" alphaBlending="true" customShaderId="36">
+      <Texture fileId="34"/>
+      <Normalmap fileId="35"/>
+      <Glossmap fileId="26"/>
+      <CustomParameter name="lightControl" value="7 0 0 0"/>
+    </Material>
+    <Material name="szyba" materialId="43" alphaBlending="true">
+      <Texture fileId="52"/>
+      <Normalmap fileId="53"/>
+      <Glossmap fileId="54"/>
+    </Material>
+    <Material name="warningStripes_mat" materialId="44">
+      <Texture fileId="37"/>
+      <Normalmap fileId="38"/>
+      <Glossmap fileId="39"/>
+    </Material>
+    <Material name="waterContainer_mat" materialId="45">
+      <Texture fileId="109"/>
+      <Normalmap fileId="110"/>
+      <Glossmap fileId="111"/>
+    </Material>
+    <Material name="wateringCanCopper_mat" materialId="46">
+      <Texture fileId="73"/>
+      <Normalmap fileId="74"/>
+      <Glossmap fileId="75"/>
+    </Material>
+  </Materials>
+
+
+  <Shapes externalShapesFile="bigSheepBarnPasture.i3d.shapes">
+  </Shapes>
+
+
+  <Dynamics>
+  </Dynamics>
+
+  <Scene>
+      <TransformGroup name="sheepBarn" translation="0 0.4 0" clipDistance="1000" nodeId="210">
+        <TransformGroup name="teleportNode" translation="0 0.22 0" nodeId="211"/>
+        <TransformGroup name="food" translation="0 0.22 0" nodeId="212">
+          <Shape shapeId="1" name="fillVolumeFood" translation="3.28751 -0.319788 -7.43677" rotation="17.2795 -0 2e-06" clipDistance="150" nodeId="213" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="2" name="exactFillRootNodeFood" translation="-5.1536 -0.141679 -6.39713" scale="1.6 1 3.21758" visibility="false" static="true" collisionMask="1073741824" nodeId="214" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <TransformGroup name="foodPlaces" nodeId="215">
+            <TransformGroup name="foodPlace1" translation="-10.7878 -0.2 -6.38724" rotation="180 1.86693e-05 -180" nodeId="216"/>
+            <TransformGroup name="foodPlace2" translation="-6.48553 -0.2 -6.31996" rotation="180 1.86693e-05 -180" nodeId="217"/>
+            <TransformGroup name="foodPlace3" translation="2.84956 -0.2 -6.41531" rotation="180 1.86693e-05 -180" nodeId="218"/>
+            <TransformGroup name="foodPlace4" translation="7.79344 -0.2 -6.45186" rotation="180 1.86693e-05 -180" nodeId="219"/>
+            <TransformGroup name="foodPlace5" translation="17.6003 -0.2 -6.35607" rotation="180 1.86693e-05 -180" nodeId="220"/>
+            <TransformGroup name="foodPlace6" translation="22.8587 -0.2 -6.43945" rotation="180 1.86693e-05 -180" nodeId="221"/>
+          </TransformGroup>
+          <Shape shapeId="3" name="baleTrigger" translation="0.0583445 0.0398268 0.0488436" scale="1.6 1 6.26381" visibility="false" static="true" trigger="true" collisionMask="16777216" nodeId="222" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="doors" translation="0 0.22 0" clipDistance="300" nodeId="223">
+          <TransformGroup name="drzwiCzarne01" nodeId="224">
+            <Shape shapeId="4" name="drzwiCzarne01lewe" translation="-18.1978 2.18428 -8.1825" kinematic="true" nodeId="225" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="5" name="drzwiCzarne01leweAT01" nodeId="226" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="6" name="drzwiCzarne01leweAT03" nodeId="227" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="7" name="drzwiCzarne01prawe" translation="-20.5782 2.18428 -8.1825" kinematic="true" nodeId="228" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="8" name="drzwiCzarne01praweAT01" translation="0 0 -9.53674e-07" nodeId="229" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="9" name="drzwiCzarne01praweAT03" translation="0 0 -9.53674e-07" nodeId="230" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="10" name="drzwiCzarne01zasuwa" translation="1.26901 -1.11464 -0.011342" nodeId="231" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne01Trigger" translation="-19.3774 1.39215 -8.16052" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="232" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiCzarne02" nodeId="233">
+            <Shape shapeId="12" name="drzwiCzarne02lewe" translation="1.19023 2.18428 -8.1825" kinematic="true" nodeId="234" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="5" name="drzwiCzarne02leweAT01" translation="0 0 -9.53674e-07" nodeId="235" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="6" name="drzwiCzarne02leweAT03" translation="0 0 -9.53674e-07" nodeId="236" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="13" name="drzwiCzarne02prawe" translation="-1.19023 2.18428 -8.1825" kinematic="true" nodeId="237" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="8" name="drzwiCzarne02praweAT01" nodeId="238" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="9" name="drzwiCzarne02praweAT03" nodeId="239" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="10" name="drzwiCzarne02zasuwa" translation="1.26778 -1.11464 -0.0113411" nodeId="240" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne02Trigger" translation="-0.0116763 1.39215 -8.16052" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="241" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiCzarne03" nodeId="242">
+            <Shape shapeId="12" name="drzwiCzarne03lewe" translation="15.7312 2.18428 -8.1825" kinematic="true" nodeId="243" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="5" name="drzwiCzarne03leweAT01" nodeId="244" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="6" name="drzwiCzarne03leweAT03" nodeId="245" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="7" name="drzwiCzarne03prawe" translation="13.3508 2.18428 -8.1825" kinematic="true" nodeId="246" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="8" name="drzwiCzarne03praweAT01" nodeId="247" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="9" name="drzwiCzarne03praweAT03" nodeId="248" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="14" name="drzwiCzarne03zasuwa" translation="1.26944 -1.11464 -0.011342" nodeId="249" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne03Trigger" translation="14.5097 1.39215 -8.16052" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="250" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiCzarne04" nodeId="251">
+            <Shape shapeId="15" name="drzwiCzarne04lewe" translation="13.3508 2.18428 8.18336" rotation="0 -125 0" kinematic="true" nodeId="252" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="16" name="drzwiCzarne04leweAT01" nodeId="253" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="17" name="drzwiCzarne04leweAT03" nodeId="254" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="18" name="drzwiCzarne04prawe" translation="15.7312 2.18428 8.18336" rotation="0 125 0" kinematic="true" nodeId="255" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="19" name="drzwiCzarne04praweAT01" nodeId="256" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="20" name="drzwiCzarne04praweAT03" nodeId="257" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="21" name="drzwiCzarne04zasuwa" translation="-1.269 -1.11464 0.011343" nodeId="258" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne04Trigger" translation="14.7423 1.11242 8.05816" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="259" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiCzarne05" nodeId="260">
+            <Shape shapeId="15" name="drzwiCzarne05lewe" translation="-1.19023 2.18428 8.18336" rotation="0 -125 0" kinematic="true" nodeId="261" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="16" name="drzwiCzarne05leweAT01" nodeId="262" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="17" name="drzwiCzarne05leweAT03" nodeId="263" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="18" name="drzwiCzarne05prawe" translation="1.19023 2.18428 8.18336" rotation="0 125 0" kinematic="true" nodeId="264" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="19" name="drzwiCzarne05praweAT01" nodeId="265" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="20" name="drzwiCzarne05praweAT03" nodeId="266" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="21" name="drzwiCzarne05zasuwa" translation="-1.267 -1.11464 0.011343" nodeId="267" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne05Trigger" translation="-0.0871385 1.11242 8.05816" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="268" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiCzarne06" nodeId="269">
+            <Shape shapeId="22" name="drzwiCzarne06lewe" translation="-20.5782 2.18428 8.18336" rotation="0 -125 0" kinematic="true" nodeId="270" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="16" name="drzwiCzarne06leweAT01" nodeId="271" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="17" name="drzwiCzarne06leweAT03" nodeId="272" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="23" name="drzwiCzarne06prawe" translation="-18.1978 2.18428 8.18336" rotation="0 125 0" kinematic="true" nodeId="273" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="19" name="drzwiCzarne06praweAT01" nodeId="274" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="20" name="drzwiCzarne06praweAT03" nodeId="275" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="21" name="drzwiCzarne06zasuwa" translation="-1.28244 -1.11464 0.011343" nodeId="276" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiCzarne06Trigger" translation="-19.4216 1.11242 8.05816" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="277" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiFront" nodeId="278">
+            <Shape shapeId="24" name="drzwiFrontLewe" translation="-32.119 2.88178 -1.66452" kinematic="true" nodeId="279" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="25" name="drzwiFrontLeweAT01" nodeId="280" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="26" name="drzwiFrontLeweAT03" nodeId="281" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="27" name="drzwiFrontPrawe" translation="-32.119 2.53907 1.65528" kinematic="true" nodeId="282" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="28" name="drzwiFrontPraweAT01" nodeId="283" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="29" name="drzwiFrontPraweAT03" nodeId="284" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="30" name="drzwiFrontZasuwa" translation="-0.00884628 -1.0616 -1.73647" nodeId="285" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiFrontTrigger" translation="-32.1055 1.91177 1.20819e-08" rotation="-180 0 -180" static="true" trigger="true" collisionMask="3145728" nodeId="286" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiTyl" nodeId="287">
+            <Shape shapeId="31" name="drzwiTylLewe" translation="32.0765 2.66565 1.65093" kinematic="true" nodeId="288" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="32" name="drzwiTylLeweAT01" nodeId="289" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="33" name="drzwiTylLeweAT03" nodeId="290" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="34" name="drzwiTylPrawe" translation="32.0765 2.66565 -1.64785" kinematic="true" nodeId="291" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="35" name="drzwiTylPraweAT01" nodeId="292" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="36" name="drzwiTylPraweAT03" nodeId="293" materialIds="12" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="37" name="drzwiTylZasuwa" translation="0.0113449 -1.23197 1.7255" nodeId="294" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiTylTrigger" translation="32.0587 1.39215 0" rotation="0 90 0" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="295" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiGora01" nodeId="296">
+            <Shape shapeId="38" name="drzwiGora01" translation="-18.8998 5.50533 -8.1794" kinematic="true" nodeId="297" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="39" name="drzwiGora01AT01" nodeId="298" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="40" name="drzwiGora01AT03" nodeId="299" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiGora01Trigger" translation="-19.3382 5.37223 -7.94502" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="300" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiGora02" nodeId="301">
+            <Shape shapeId="38" name="drzwiGora02" translation="0.483601 5.50533 -8.1794" kinematic="true" nodeId="302" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="39" name="drzwiGora02AT01" nodeId="303" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="40" name="drzwiGora02AT03" nodeId="304" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiGora02Trigger" translation="-0.0162854 5.37223 -7.94502" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="305" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwiGora03" nodeId="306">
+            <Shape shapeId="38" name="drzwiGora03" translation="19.8716 5.50533 -8.1794" kinematic="true" nodeId="307" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="39" name="drzwiGora03AT01" nodeId="308" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="40" name="drzwiGora03AT03" nodeId="309" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwiGora03Trigger" translation="19.379 5.37223 -7.94502" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="310" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="drzwGoraWejsciowe" nodeId="311">
+            <Shape shapeId="41" name="drzwiWejscioweGora" translation="31.7069 6.26397 2.19336" kinematic="true" nodeId="312" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="42" name="drzwiWejscioweGoraAT01" nodeId="313" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="43" name="drzwiWejscioweGoraAT03" nodeId="314" materialIds="12" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="drzwGoraWejscioweTrigger" translation="31.7044 5.77988 1.51473" rotation="0 90 0" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="315" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          </TransformGroup>
+          <TransformGroup name="bramka01" nodeId="316">
+            <Shape shapeId="44" name="bramka01" translation="16.6468 1.12809 15.9452" rotation="0 -90 0" kinematic="true" nodeId="317" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="45" name="bramkaPrzeslo" nodeId="318" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="bramka01Trigger" translation="14.4306 0.980269 15.8149" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="319" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            <Shape shapeId="46" name="slupekBramka" translation="16.7506 -0.40493 15.9378" rotation="-0 -90 0" nodeId="320" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-0.0108871 1.42886 -0.0621576" nodeId="321" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </TransformGroup>
+          <TransformGroup name="bramka02" nodeId="322">
+            <Shape shapeId="44" name="bramka02" translation="20.733 1.12809 10.8267" kinematic="true" nodeId="323" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="45" name="bramkaPrzeslo" nodeId="324" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="11" name="bramka02Trigger" translation="20.7271 0.980269 12.9128" rotation="-0 90 0" scale="0.416641 0.690135 1" static="true" trigger="true" collisionMask="3145728" nodeId="325" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            <Shape shapeId="46" name="slupekBramka" translation="20.7256 -0.40493 10.7229" nodeId="326" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-0.0108871 1.42886 -0.0621576" nodeId="327" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="storage" translation="0 0.22 0" nodeId="328"/>
+        <TransformGroup name="straw" translation="0 0.22 0" nodeId="329">
+          <Shape shapeId="48" name="exactFillRootNodeStraw" translation="-5.21692 0.0360534 4.83789" scale="1.585 1 0.621263" static="true" collisionMask="1073741824" nodeId="330" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="49" name="strawPlane" translation="0 -0.266 0" nodeId="331" materialIds="40" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="50" name="baleTriggerStraw" rotation="-1.51312e-12 -0 1.73028e-05" scale="5.39876 0.999999 4.07007" static="true" trigger="true" collisionMask="16777216" clipDistance="400" nodeId="332" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="palletAreas" nodeId="333">
+          <Shape shapeId="51" name="palletTrigger" translation="-10.3925 2.37553 -10.7596" rotation="0 90 0" static="true" trigger="true" collisionMask="2097152" nodeId="334" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <TransformGroup name="palletArea1Start" translation="-5.01178 0.3 -9.29183" rotation="0 90 0" nodeId="335">
+            <TransformGroup name="palletArea1End" translation="0 0 -11.1006" nodeId="336"/>
+          </TransformGroup>
+          <TransformGroup name="palletArea2Start" translation="-5.01178 0.3 -12.1629" rotation="0 90 0" nodeId="337">
+            <TransformGroup name="palletArea2End" translation="0 0 -11.1006" nodeId="338"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="lights" translation="0 0.22 0" nodeId="339">
+          <TransformGroup name="oboraSwiatlo" nodeId="340">
+            <Shape shapeId="52" name="oboraSwiatloTrigger" translation="-3.63724 1.1444 -9.23476" rotation="-2.21759e-05 -90 2.21763e-05" scale="0.0390199 0.585258 0.0668552" static="true" trigger="true" collisionMask="1048576" nodeId="341" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            <TransformGroup name="pstryczek01" nodeId="342">
+              <Shape shapeId="53" name="przyciskObora01" translation="0 0 -10.91" clipDistance="50" nodeId="343" materialIds="8" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="54" name="przyciskObora02" translation="0 0 -10.9181" clipDistance="50" nodeId="344" materialIds="8" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="55" name="przyciskObora03" translation="0 0 -10.91" clipDistance="50" nodeId="345" materialIds="8" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="56" name="przyciskObora04" translation="0 0 -10.9181" clipDistance="50" nodeId="346" materialIds="8" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <Shape shapeId="57" name="lampaPGR01" translation="21.8127 3.49339 0.0284496" nodeId="347" materialIds="6" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="58" name="lampaPGRzarowka" nodeId="348" materialIds="28" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="59" name="lampaPGRklosz" nodeId="349" materialIds="41" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="60" name="lampaPGRemmisive01" nodeId="350" materialIds="42" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="57" name="lampaPGR02" translation="7.19232 3.47227 0.0211925" nodeId="351" materialIds="6" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="58" name="lampaPGRzarowka" nodeId="352" materialIds="28" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="59" name="lampaPGRklosz" nodeId="353" materialIds="41" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="60" name="lampaPGRemmisive02" nodeId="354" materialIds="42" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="57" name="lampaPGR03" translation="-7.01662 3.49304 0.0150432" nodeId="355" materialIds="6" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="58" name="lampaPGRzarowka" nodeId="356" materialIds="28" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="59" name="lampaPGRklosz" nodeId="357" materialIds="41" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="60" name="lampaPGRemmisive03" nodeId="358" materialIds="42" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="57" name="lampaPGR04" translation="-21.929 3.48452 0.016485" nodeId="359" materialIds="6" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="58" name="lampaPGRzarowka" nodeId="360" materialIds="28" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="59" name="lampaPGRklosz" nodeId="361" materialIds="41" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="60" name="lampaPGRemmisive04" nodeId="362" materialIds="42" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <TransformGroup name="realLights01" nodeId="363">
+              <TransformGroup name="realLightsLow01" nodeId="364">
+                <Light name="spotLight01" translation="21.8114 3.27155 0.0302062" rotation="-90 90 0" clipDistance="250" nodeId="365" type="spot" color="1.6 1.41 0.828" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="256" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="7" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight02" translation="7.19777 3.27026 0.024049" rotation="-90 90 0" clipDistance="250" nodeId="366" type="spot" color="1.6 1.5236 1.11" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="256" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="7" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight03" translation="-7.01843 3.29125 0.0173464" rotation="-90 90 0" clipDistance="250" nodeId="367" type="spot" color="1.6 1.41 0.828141" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="256" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="7" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight04" translation="-21.9272 3.2828 0.0183767" rotation="-90 90 0" clipDistance="250" nodeId="368" type="spot" color="1.6 1.41 0.828" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="256" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="7" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+              </TransformGroup>
+              <TransformGroup name="realLightsHigh01" nodeId="369">
+                <Light name="spotLight01" translation="21.8114 3.272 0.0302062" rotation="-90 90 0" clipDistance="250" nodeId="370" type="spot" color="1.6 1.41 0.828141" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="5" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight02" translation="7.19777 3.27026 0.024" rotation="-90 90 0" clipDistance="250" nodeId="371" type="spot" color="1.6 1.5236 1.11" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="5" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight03" translation="-7.01843 3.291 0.0173464" rotation="-90 90 0" clipDistance="250" nodeId="372" type="spot" color="1.6 1.41 0.828141" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="5" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+                <Light name="spotLight04" translation="-21.9272 3.283 0.0183767" rotation="-90 90 0" clipDistance="250" nodeId="373" type="spot" color="1.6 1.41 0.828141" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="5" coneAngle="170" dropOff="1" weatherPreventMask="0"/>
+              </TransformGroup>
+            </TransformGroup>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="liquidManure" translation="0 0.22 0" nodeId="374">
+          <Shape shapeId="61" name="lqiuidManureTrigger" translation="-30.09 0.18671 -9.97313" scale="0.647737 1 0.356852" static="true" trigger="true" collisionMask="1073741824" nodeId="375" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <TransformGroup name="aiLoadingNodeLiquidManure" translation="-29.9123 0 -10.7878" rotation="0 -90 0" nodeId="376"/>
+        </TransformGroup>
+        <TransformGroup name="waterPlaces" translation="0 0.22 0" nodeId="377"/>
+        <TransformGroup name="navigationRootNode" translation="0 0.22 0" nodeId="378">
+          <Shape shapeId="62" name="navigationMesh" nodeId="379" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true" buildNavMeshMask="254"/>
+          <Shape shapeId="63" name="walkingPlane" static="true" collisionMask="131072" nodeId="380" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="warningStripes" translation="0 0.22 0" nodeId="381">
+          <TransformGroup name="markerWool" translation="-4.60118 -0.2 -13.4805" rotation="-0 90 0" nodeId="382">
+            <Shape shapeId="64" name="markerWoolDecal1" clipDistance="100" nodeId="383" materialIds="44" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="65" name="markerWoolDecal2" translation="-5.23192 0 -2.06718e-15" clipDistance="100" nodeId="384" materialIds="44" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="66" name="markerWoolDecal3" translation="-5.23192 0 -11.4899" clipDistance="100" nodeId="385" materialIds="44" receiveShadows="true" decalLayer="1"/>
+            <Shape shapeId="67" name="markerWoolDecal4" translation="-9.31223e-15 0 -11.4899" clipDistance="100" nodeId="386" materialIds="44" receiveShadows="true" decalLayer="1"/>
+          </TransformGroup>
+          <TransformGroup name="markerAnimals" translation="-29.6029 0 0" nodeId="387"/>
+          <TransformGroup name="markerLiquidManure" translation="-30.7449 0 -9.87644" nodeId="388"/>
+          <TransformGroup name="markerFood" translation="-23.6915 0 5.04096e-09" rotation="0 -90 0" nodeId="389"/>
+        </TransformGroup>
+        <Shape shapeId="68" name="infoTrigger" translation="-0.228729 4.84906 -1.085" scale="1.10928 1 0.406968" visibility="false" static="true" trigger="true" collisionMask="3145728" nodeId="390" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        <Shape shapeId="69" name="loadingTrigger" translation="-30.6266 1.892 0.0809346" visibility="false" static="true" trigger="true" collisionMask="3145728" nodeId="391" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        <TransformGroup name="clearAreas" nodeId="392">
+          <TransformGroup name="clearArea1Start" translation="36.3444 0 -10.2208" nodeId="393">
+            <TransformGroup name="clearArea1Width" translation="0 0 28.3303" nodeId="394"/>
+            <TransformGroup name="clearArea1Height" translation="-70.4519 0 0" nodeId="395"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="levelAreas" nodeId="396">
+          <TransformGroup name="levelArea1Start" translation="36.0854 0 -11.1865" nodeId="397">
+            <TransformGroup name="levelArea1Width" translation="0 0 28.6552" nodeId="398"/>
+            <TransformGroup name="levelArea1Height" translation="-70.8605 0 0" nodeId="399"/>
+          </TransformGroup>
+          <TransformGroup name="levelArea2Start" translation="28.0695 -0.4 2.20392" nodeId="400">
+            <TransformGroup name="levelArea2Width" translation="0 0 -4.4" nodeId="401"/>
+            <TransformGroup name="levelArea2Height" translation="-56.2994 0 0" nodeId="402"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="indoorAreas" translation="0 0.22 0" nodeId="403">
+          <TransformGroup name="indoorArea1Start" translation="32.3 0 -8.3" nodeId="404">
+            <TransformGroup name="indoorArea1Width" translation="0 0 16.6" nodeId="405"/>
+            <TransformGroup name="indoorArea1Height" translation="-64.6 0 0" nodeId="406"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="tipCol" translation="0 0.22 0" nodeId="407">
+          <Shape shapeId="70" name="tipCol01" translation="-26.4544 1.5 -7.8" static="true" collisionMask="524288" nodeId="408" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="71" name="tipCol02" translation="32.094 1.5 -5.03657" static="true" collisionMask="524288" nodeId="409" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="72" name="tipCol03" translation="-32.094 1.5 -5.06521" static="true" collisionMask="524288" nodeId="410" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="73" name="tipCol04" translation="-26.5335 1.5 7.8" static="true" collisionMask="524288" nodeId="411" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="74" name="tipCol05" translation="-9.75222 1.5 -7.8" static="true" collisionMask="524288" nodeId="412" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="75" name="tipCol06" translation="7.42492 1.5 -7.8" static="true" collisionMask="524288" nodeId="413" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="76" name="tipCol07" translation="24.4243 1.5 -7.8" static="true" collisionMask="524288" nodeId="414" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="77" name="tipCol08" translation="32.094 1.5 5.15879" static="true" collisionMask="524288" nodeId="415" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="72" name="tipCol09" translation="-32.094 1.5 5.21565" static="true" collisionMask="524288" nodeId="416" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="78" name="tipCol10" translation="-9.87409 1.5 7.8" static="true" collisionMask="524288" nodeId="417" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="79" name="tipCol11" translation="7.29439 1.5 7.8" static="true" collisionMask="524288" nodeId="418" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="80" name="tipCol12" translation="24.0123 1.5 7.8" static="true" collisionMask="524288" nodeId="419" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+        </TransformGroup>
+        <TransformGroup name="testAreas" translation="0 0.22 0" nodeId="420">
+          <TransformGroup name="testArea1Start" translation="-32.5999 0 -8.6" nodeId="421">
+            <TransformGroup name="testArea1End" translation="65.2 13 17.2" nodeId="422"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="tipOcclusionUpdateAreas" translation="0 0.22 0" nodeId="423">
+          <TransformGroup name="tipOcclusionUpdateArea1Start" translation="-32.5999 0 -8.6" nodeId="424">
+            <TransformGroup name="tipOcclusionUpdateArea1End" translation="65.2 0 17.2" nodeId="425"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="winter" translation="0 0.22 0" nodeId="426"/>
+        <TransformGroup name="visuals" translation="0 0.22 0" nodeId="427">
+          <Shape shapeId="81" name="dachBlachaNowa" static="true" clipDistance="1000" nodeId="428" materialIds="19" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="82" name="dachBlachaStara" static="true" clipDistance="1000" nodeId="429" materialIds="20" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="83" name="fundamenty" clipDistance="1000" nodeId="430" materialIds="7" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="84" name="murekOgrodzeniowy" translation="-32.019 -0.4 8.25" static="true" clipDistance="300" nodeId="431" materialIds="7" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="85" name="barierkaMetalowa" nodeId="432" materialIds="9" castsShadows="true" receiveShadows="true"/>
+          </Shape>
+          <Shape shapeId="86" name="muryZewnatrz" clipDistance="1000" nodeId="433" materialIds="9" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="87" name="ramaOkna" clipDistance="500" nodeId="434" materialIds="9" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="88" name="rynny" clipDistance="250" nodeId="435" materialIds="7" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="89" name="schodki" clipDistance="250" nodeId="436" materialIds="12" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="90" name="scianaCegla" clipDistance="300" nodeId="437" materialIds="12" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="91" name="wnetrze" clipDistance="500" nodeId="438" materialIds="7" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="92" name="decalsMainObora" clipDistance="200" nodeId="439" materialIds="5" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="93" name="elektrykaKableObora" translation="-21.929 3.48541 0.0200326" clipDistance="150" nodeId="440" materialIds="5" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="94" name="krataObora" static="true" clipDistance="150" nodeId="441" materialIds="26" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="95" name="sianoObora" clipDistance="100" nodeId="442" materialIds="35" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="96" name="szybyObora" clipDistance="150" nodeId="443" materialIds="43" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="97" name="metalDachObora" clipDistance="50" nodeId="444" materialIds="5" castsShadows="true" receiveShadows="true"/>
+          <TransformGroup name="ogrodzenie" clipDistance="300" nodeId="445">
+            <Shape shapeId="98" name="slupek" translation="12.3919 -0.38 15.9508" rotation="0 -90 0" nodeId="446" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 0.0876761" rotation="0 180 0" nodeId="447" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="98" name="slupek" translation="10.3019 -0.38 15.9508" rotation="0 -90 0" nodeId="448" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="8.21188 -0.38 15.9508" rotation="0 -90 0" nodeId="449" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="6.12188 -0.38 15.9508" rotation="0 -90 0" nodeId="450" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="4.03188 -0.38 15.9508" rotation="0 -90 0" nodeId="451" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="1.94188 -0.38 15.9508" rotation="0 -90 0" nodeId="452" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-0.148118 -0.38 15.9508" rotation="0 -90 0" nodeId="453" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 0.0876761" rotation="0 180 0" nodeId="454" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 -0.088" nodeId="455" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="98" name="slupek" translation="-2.23812 -0.38 15.9508" rotation="0 -90 0" nodeId="456" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-4.32812 -0.38 15.9508" rotation="0 -90 0" nodeId="457" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-6.41812 -0.38 15.9508" rotation="0 -90 0" nodeId="458" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-8.50812 -0.38 15.9508" rotation="0 -90 0" nodeId="459" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-10.5981 -0.38 15.9508" rotation="0 -90 0" nodeId="460" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-12.6881 -0.38 15.9508" rotation="0 -90 0" nodeId="461" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 -0.088" nodeId="462" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 0.0876761" rotation="0 180 0" nodeId="463" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="98" name="slupek" translation="-14.7781 -0.38 15.9508" rotation="0 -90 0" nodeId="464" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-16.8681 -0.38 15.9508" rotation="0 -90 0" nodeId="465" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-18.9581 -0.38 15.9508" rotation="0 -90 0" nodeId="466" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-21.0481 -0.38 15.9508" rotation="0 -90 0" nodeId="467" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-23.1381 -0.38 15.9508" rotation="0 -90 0" nodeId="468" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-25.2281 -0.38 15.9508" rotation="0 -90 0" nodeId="469" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 -0.088" nodeId="470" materialIds="9" castsShadows="true" receiveShadows="true"/>
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 0.0876761" rotation="0 180 0" nodeId="471" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="98" name="slupek" translation="-27.3181 -0.38 15.9508" rotation="0 -90 0" nodeId="472" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-29.4081 -0.38 15.9508" rotation="0 -90 0" nodeId="473" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="98" name="slupek" translation="-31.7714 -0.38 15.9508" rotation="0 -90 0" nodeId="474" materialIds="9" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="47" name="slupekPodpora" translation="-5.21893e-05 1.42886 -0.088" nodeId="475" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="98" name="slupek" translation="20.6288 -0.38 14.9698" rotation="0 -74.0825 0" nodeId="476" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="99" name="slupekPrzyScianie" translation="20.7331 -0.165766 8.30262" nodeId="477" materialIds="9" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="100" name="siatka" static="true" nodeId="478" materialIds="36" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <Shape shapeId="101" name="collisionInterior" static="true" nodeId="479" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <Shape shapeId="102" name="collisionMain" static="true" nodeId="480" materialIds="24" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+          <TransformGroup name="decals" nodeId="481">
+            <Shape shapeId="103" name="pipeBigEnd01" translation="-30.7134 -0.467594 -8.3533" rotation="0 -0 -90" scale="0.7 0.7 0.7" static="true" clipDistance="500" nodeId="482" materialIds="37" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="104" name="manholeBase" lockedgroup="true" translation="-29.9357 0.117752 -8.98295" static="true" clipDistance="300" nodeId="483" materialIds="29" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="105" name="manhole" translation="0 0.165 0" clipDistance="300" nodeId="484" materialIds="29" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="106" name="brickPile02" lockedgroup="true" translation="30.9961 4.46719 -7.36231" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="50" nodeId="485" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="107" name="col" translation="-0.335806 0 0.170624" visibility="false" static="true" density="0.0001" nodeId="486" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="108" name="bucketTrash01" lockedgroup="true" translation="31.3175 4.46719 7.32908" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="30" nodeId="487" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="109" name="col" translation="0 -1.90735e-08 3.8147e-08" visibility="false" static="true" density="0.0001" nodeId="488" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="110" name="bucketTrash03" lockedgroup="true" translation="30.9306 4.46719 7.77745" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="30" nodeId="489" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="111" name="col" translation="-6.10352e-06 0.00122561 -0.00517334" visibility="false" static="true" density="0.0001" nodeId="490" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+              <Shape shapeId="112" name="decal" clipDistance="20" nodeId="491" materialIds="33" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+            </Shape>
+            <Shape shapeId="113" name="bucketTrash02" lockedgroup="true" translation="22.1221 4.46719 -7.54621" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="30" nodeId="492" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="114" name="decals" translation="-0.000464784 0.000369059 -9.35145e-05" clipDistance="30" nodeId="493" materialIds="33" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+              <Shape shapeId="115" name="col" translation="0.0171575 -0.00371102 -0.00358175" visibility="false" static="true" density="0.0001" nodeId="494" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="116" name="brickPile01" lockedgroup="true" translation="23.4262 4.46719 -7.54169" rotation="1.1355e-05 -28.0857 -5.34575e-06" clipDistance="50" nodeId="495" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="117" name="col" translation="-0.137495 2e-08 0.298156" visibility="false" static="true" density="0.0001" nodeId="496" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="118" name="barrel02" lockedgroup="true" translation="-30.9868 -0.2 6.96719" static="true" density="0.0001" nodeId="497" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="119" name="barrel02Vis" clipDistance="45" nodeId="498" materialIds="13" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="120" name="wateringCanCopper" lockedgroup="true" translation="-31.1586 -0.2 6.47981" rotation="0 16.0057 0" static="true" density="0.5" nodeId="499" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="121" name="wateringCanCopper_vis" clipDistance="40" nodeId="500" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="113" name="bucketTrash02" lockedgroup="true" translation="31.1273 -0.2 -2.98875" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="30" nodeId="501" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="114" name="decals" translation="-0.000464784 0.000369059 -9.35145e-05" clipDistance="30" nodeId="502" materialIds="33" castsShadows="true" receiveShadows="true" decalLayer="1"/>
+              <Shape shapeId="115" name="col" translation="0.0171575 -0.00371102 -0.00358175" visibility="false" static="true" density="0.0001" nodeId="503" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="106" name="brickPile02" lockedgroup="true" translation="-4.24141 4.46719 -7.60092" rotation="1.00179e-05 -0.000806069 -7.04811e-11" clipDistance="50" nodeId="504" materialIds="30" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="107" name="col" translation="-0.335806 0 0.170624" visibility="false" static="true" density="0.0001" nodeId="505" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+            </Shape>
+            <Shape shapeId="122" name="buildingSack01" translation="-5.32973 4.46719 -7.27079" rotation="11.6551 8.26983 5.74122" static="true" clipDistance="60" nodeId="506" materialIds="16" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="123" name="gardenSink04bucket_vis" translation="-31.1768 -0.2 2.91344" clipDistance="30" nodeId="507" materialIds="21" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="124" name="bucketWood02" lockedgroup="true" translation="-28.4671 1.89733 7.54985" rotation="-4.4511e-12 -0 0" dynamic="true" density="0.25" nodeId="508" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="125" name="bucketWood02_vis" translation="0 2.84217e-16 0" clipDistance="20" nodeId="509" materialIds="15" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <TransformGroup name="stormLampOld01b_PREFAB" lockedgroup="true" translation="-24.2779 1.89733 7.57461" rotation="180 -38.4252 -180" clipDistance="60" nodeId="510">
+              <Shape shapeId="126" name="stormLampOld01OFF" lockedgroup="true" rotation="-3.23639e-22 -4.60768 -3.20816e-14" clipDistance="30" nodeId="511" materialIds="38" castsShadows="true" receiveShadows="true">
+                <Shape shapeId="127" name="col" translation="-0.000562009 0.107748 -8.07319e-08" visibility="false" static="true" density="0.0001" nodeId="512" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true"/>
+                <Shape shapeId="128" name="glass" clipDistance="10" nodeId="513" materialIds="39" castsShadows="true" receiveShadows="true"/>
+              </Shape>
+              <Shape shapeId="129" name="lanternHandle" translation="0 0.336998 0" rotation="-158.525 -4.60802 -3.20816e-14" clipDistance="20" nodeId="514" materialIds="38" castsShadows="true" receiveShadows="true"/>
+            </TransformGroup>
+            <Shape shapeId="120" name="wateringCanCopper" lockedgroup="true" translation="5.15052 1.89733 7.58452" rotation="-180 -4.64812 -180" dynamic="true" density="0.5" nodeId="515" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="121" name="wateringCanCopper_vis" clipDistance="40" nodeId="516" materialIds="46" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="130" name="paintStroke" lockedgroup="true" translation="9.94414 1.91798 -7.61876" rotation="-180 -11.875 -180" static="true" nodeId="517" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="131" name="paintStroke_vis" clipDistance="20" nodeId="518" materialIds="32" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="132" name="cleaningAgent" translation="-14.7916 1.89733 -7.67362" rotation="-180 54.9677 -180" static="true" clipDistance="30" nodeId="519" materialIds="25" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="133" name="paperTowelRoll02" translation="-14.6979 1.89733 -7.80683" rotation="-0 90 0" static="true" clipDistance="30" nodeId="520" materialIds="25" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="134" name="oiler01" lockedgroup="true" translation="23.8509 1.89733 -8.12215" rotation="-0 -90 0" dynamic="true" density="0.75" nodeId="521" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="135" name="oiler01_vis" translation="0 3.37508e-16 0" clipDistance="20" nodeId="522" materialIds="31" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="136" name="hammer03" lockedgroup="true" translation="19.5047 1.91669 7.49068" rotation="-10.4904 66.6213 -9.64605" static="true" density="0.75" nodeId="523" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="137" name="hammer03_vis" clipDistance="20" nodeId="524" materialIds="22" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="138" name="pitchfork" translation="-31.0968 -0.2 -2.86669" rotation="-9.39198 90 0" static="true" clipDistance="80" nodeId="525" materialIds="23" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="139" name="shovelGreen01" lockedgroup="true" translation="-26.6565 -0.187749 1.80352" rotation="169.773 -8.50179e-06 -180" dynamic="true" nodeId="526" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="140" name="shovelGreen01_vis" clipDistance="30" nodeId="527" materialIds="34" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="141" name="broom02_vis" translation="-30.9372 -0.2 -3.12445" rotation="-16.031 90 0" static="true" clipDistance="20" nodeId="528" materialIds="25" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="142" name="waterContainer01" lockedgroup="true" translation="-9.88863 1.89733 -7.64983" rotation="-2.89016e-05 74.6441 0" dynamic="true" density="2" clipDistance="60" nodeId="529" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="143" name="waterContainer01_vis" clipDistance="40" nodeId="530" materialIds="45" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="144" name="cardboardBoxClosed01" lockedgroup="true" translation="24.575 1.89733 -7.69212" rotation="-180 27.4924 -180" static="true" density="0.0001" nodeId="531" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="145" name="visual" translation="7.62939e-08 0 1.52588e-07" clipDistance="70" nodeId="532" materialIds="17" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="146" name="cardboardBoxOpen01" lockedgroup="true" translation="23.988 1.89733 -7.61102" rotation="-180 -1.00179e-05 -180" static="true" density="0.0001" nodeId="533" materialIds="27" castsShadows="true" receiveShadows="true" nonRenderable="true">
+              <Shape shapeId="147" name="visual" translation="0.0230242 0 0.000288916" clipDistance="70" nodeId="534" materialIds="17" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="148" name="paintCap" lockedgroup="true" translation="24.0642 1.89733 7.50075" rotation="-0 90 0" clipDistance="20" nodeId="535" materialIds="32" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="149" name="boardStack02Board" translation="-26.5896 -0.243333 0" scale="1 0.5 1.11095" static="true" clipDistance="250" nodeId="536" materialIds="14" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="149" name="boardStack02Board" translation="-6.61506 -0.243333 0" scale="1 0.5 1.11095" static="true" clipDistance="250" nodeId="537" materialIds="14" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="149" name="boardStack02Board" translation="-11.3373 -0.243333 0" scale="1 0.5 1.11095" static="true" clipDistance="250" nodeId="538" materialIds="14" castsShadows="true" receiveShadows="true"/>
+          </TransformGroup>
+          <Shape shapeId="150" name="konstrukcjaDachuObora" clipDistance="150" nodeId="539" materialIds="10" castsShadows="true" receiveShadows="true"/>
+          <Shape shapeId="151" name="skrzynkiElektryczneObora" translation="0 0 -10.9181" clipDistance="150" nodeId="540" materialIds="8" castsShadows="true" receiveShadows="true"/>
+          <TransformGroup name="lampaUliczna" nodeId="541">
+            <Shape shapeId="152" name="lampaPalonk" translation="-32.2487 3.99868 0.0132411" rotation="0 -0 -90" scale="0.563744 0.563744 0.563744" nodeId="542" materialIds="11" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="153" name="lampaUliczna" translation="-32.2487 3.99868 0.0132411" nodeId="543" materialIds="28" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="154" name="lampaUlicznaEmmisive" translation="-32.2487 3.99868 0.0132411" nodeId="544" materialIds="42" castsShadows="true" receiveShadows="true" weatherRequiredMask="64"/>
+            <Shape shapeId="155" name="lampaUlicznaKlosz" translation="-32.2487 3.99868 0.0132411" nodeId="545" materialIds="41" castsShadows="true" receiveShadows="true"/>
+            <Light name="spotLight" translation="-33.173 4.8594 -0.358971" rotation="-85.6914 -16.6079 -31.185" clipDistance="500" nodeId="546" type="spot" color="0.8 0.672326 0.478392" emitDiffuse="true" emitSpecular="true" castShadowMap="true" depthMapBias="0.001" depthMapSlopeScaleBias="2" depthMapSlopeClamp="0.001" depthMapResolution="512" shadowFarDistance="80" shadowExtrusionDistance="200" pcssLightSize="50.7906" pcssLightDistance="0.66" pcssDepthBiasFactor="1" pcssMaxPenumbraSize="1" shadowPerspective="false" range="20" coneAngle="165" dropOff="0.5" weatherRequiredMask="64"/>
+          </TransformGroup>
+        </TransformGroup>
+        <TransformGroup name="manureSystem" translation="0 0.22 0" nodeId="547">
+          <Shape shapeId="156" name="connector_vis" translation="-30.7141 1.20757 -8.65319" rotation="-0 -90 0" static="true" clipDistance="50" nodeId="548" materialIds="18" castsShadows="true" receiveShadows="true">
+            <Shape shapeId="157" name="handleFront" translation="-0.265322 -0.178498 -0.032" clipDistance="300" nodeId="549" materialIds="18" castsShadows="true" receiveShadows="true"/>
+            <Shape shapeId="158" name="lockFront" translation="-0.347465 -0.44577 0.00712772" clipDistance="300" nodeId="550" materialIds="18" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="159" name="lockPartFront" translation="-0.0687896 0.23925 0.00128294" clipDistance="300" nodeId="551" materialIds="18" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="160" name="flowFront" translation="-0.141357 0.0101463 0.00395277" clipDistance="300" nodeId="552" materialIds="18" castsShadows="true" receiveShadows="true">
+              <Shape shapeId="161" name="flowPartFront" translation="0.102893 -0.0243746 -0.00403163" clipDistance="300" nodeId="553" materialIds="18" castsShadows="true" receiveShadows="true"/>
+            </Shape>
+            <Shape shapeId="162" name="flowPistonFront" translation="-0.0736097 -0.0589116 0.00302751" clipDistance="300" nodeId="554" materialIds="18" castsShadows="true" receiveShadows="true"/>
+            <TransformGroup name="refFront" translation="-0.28319 -0.30813 1.82397e-09" rotation="-1.00179e-05 -90 0" clipDistance="300" nodeId="555"/>
+          </Shape>
+        </TransformGroup>
+      </TransformGroup>
+  </Scene>
+
+  <UserAttributes>
+    <UserAttribute nodeId="408">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="409">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="410">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="411">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="412">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="413">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="414">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="415">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="416">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="417">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="418">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+    <UserAttribute nodeId="419">
+      <Attribute name="collisionHeight" type="integer" value="4"/>
+    </UserAttribute>
+  </UserAttributes>
+
+</i3D>
